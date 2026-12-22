@@ -13,8 +13,8 @@
 
   <header class="nav" id="top">
     <a class="brand" href="#top">&lt; Naser /&gt;</a>
-    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
     </button>
     <nav class="nav-links" id="navLinks">
       <a href="#about">About</a>
@@ -25,6 +25,7 @@
       <a class="nav-cta" href="resume/Mohamed_Nasser_CV.pdf" target="_blank" rel="noopener">Resume</a>
     </nav>
   </header>
+  <div class="nav-backdrop" id="navBackdrop" hidden></div>
 
   <main>
     <section class="hero">
@@ -335,6 +336,10 @@
     <p>© <span id="year"></span> Mohamed Naser</p>
     <a href="#top">Back to top</a>
   </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+    <span aria-hidden="true">↑</span>
+  </button>
 
   <script src="js/main.js"></script>
 </body>
