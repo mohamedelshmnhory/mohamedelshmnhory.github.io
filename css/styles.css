@@ -256,12 +256,17 @@ h2 {
   display: grid;
   gap: 1.2rem;
 }
-.timeline li {
+.timeline > li {
   display: grid;
   grid-template-columns: 180px 1fr;
   gap: 1.2rem;
   padding: 1.2rem 0;
   border-top: 1px solid var(--line);
+}
+.timeline ul li {
+  display: list-item;
+  padding: 0.2rem 0;
+  border: 0;
 }
 .when { color: var(--accent-2); font-size: 0.9rem; }
 .timeline h3, .feature h3, .project-card h3, .skill-grid h3 { margin: 0 0 0.35rem; }
@@ -351,7 +356,7 @@ h2 {
 }
 
 @media (max-width: 900px) {
-  .hero, .about-grid, .timeline li, .project-grid, .skill-grid, .contact-grid, .feature-top {
+  .hero, .about-grid, .timeline > li, .project-grid, .skill-grid, .contact-grid, .feature-top {
     grid-template-columns: 1fr;
     display: grid;
   }
