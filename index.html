@@ -1,148 +1,341 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    Fore more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-  -->
-  <base href="/">
-  
-  <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content=" ">
-
-  <!-- iOS meta tags & icons -->
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="folio">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mohamed Naser — Senior Mobile Application Developer. Flutter, enterprise security, and government-scale apps including the Ministry of National Guard ecosystem with 500K+ store downloads." />
+  <title>Mohamed Naser · Senior Mobile Application Developer</title>
   <link rel="icon" type="image/png" href="favicon.png" />
-
-  <title>Naser</title>
-  <link rel="manifest" href="manifest.json">
-
-  <style>
-    .loader-wrapper {
-      display: inline-block;
-      position: relative;
-      width: 120px;
-      height: 120px;
-    }
-
-    .loader-circle {
-      position: absolute;
-      width: 100%;
-      height: 100%;
-      border: 3px solid transparent;
-      border-top-color: #e64230;
-      border-radius: 50%;
-      animation: spin 1.5s linear infinite;
-    }
-
-    .loader-circle:nth-child(2) {
-      width: 80%;
-      height: 80%;
-      top: 10%;
-      left: 10%;
-      border-top-color: #e64230;
-      animation-duration: 2s;
-      animation-direction: reverse;
-    }
-
-    .loader-circle:nth-child(3) {
-      width: 60%;
-      height: 60%;
-      top: 20%;
-      left: 20%;
-      border-top-color: #e64230;
-      animation-duration: 1.5s;
-    }
-
-    .loader-dot {
-      position: absolute;
-      width: 12px;
-      height: 12px;
-      background: #e64230;
-      border-radius: 50%;
-      animation: pulse 1.5s ease-in-out infinite;
-    }
-
-    .loader-dot:nth-child(1) { top: 0; left: 50%; transform: translateX(-50%); animation-delay: 0s; }
-    .loader-dot:nth-child(2) { top: 50%; right: 0; transform: translateY(-50%); animation-delay: 0.2s; }
-    .loader-dot:nth-child(3) { bottom: 0; left: 50%; transform: translateX(-50%); animation-delay: 0.4s; }
-    .loader-dot:nth-child(4) { top: 50%; left: 0; transform: translateY(-50%); animation-delay: 0.6s; }
-
-    @keyframes spin {
-      0% { transform: rotate(0deg); }
-      100% { transform: rotate(360deg); }
-    }
-
-    @keyframes pulse {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.5); opacity: 0.5; }
-    }
-
-    .container {
-      height: 100vh;
-      width: 100vw;
-      background-color: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .center {
-      text-align: center;
-    }
-
-    .loading-text {
-      margin-top: 30px;
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-      color: #333;
-      font-size: 16px;
-      letter-spacing: 0.5px;
-      animation: fadeInOut 2s ease-in-out infinite;
-    }
-
-    @keyframes fadeInOut {
-      0%, 100% { opacity: 0.5; }
-      50% { opacity: 1; }
-    }
-  </style>
-
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
-
 <body>
+  <div class="noise" aria-hidden="true"></div>
 
+  <header class="nav" id="top">
+    <a class="brand" href="#top">&lt; Naser /&gt;</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="resume/Mohamed_Nasser_CV.pdf" target="_blank" rel="noopener">Resume</a>
+    </nav>
+  </header>
 
-  <div class="container">
-    <div class="center">
-      <div class="loader-wrapper">
-        <div class="loader-circle"></div>
-        <div class="loader-circle"></div>
-        <div class="loader-circle"></div>
-        <div class="loader-dot"></div>
-        <div class="loader-dot"></div>
-        <div class="loader-dot"></div>
-        <div class="loader-dot"></div>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Hey there <span>👋</span></p>
+        <h1>Mohamed<br /><em>Naser</em></h1>
+        <p class="role">Senior Mobile Application Developer</p>
+        <p class="lede">
+          I build secure Flutter products for government and enterprise teams.
+          Currently leading delivery at Saudi Business Machines for the Ministry of
+          National Guard ecosystem — a public app with <strong>500K+ store downloads</strong>.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View work</a>
+          <a class="btn btn-ghost" href="resume/Mohamed_Nasser_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+        </div>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/mohamed-nasser-8465331a0/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/mohamedelshmnhory" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://wa.me/966500282140" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="mailto:mo7amedelshmnhory@gmail.com">Email</a>
+        </div>
       </div>
-      <div class="loading-text">Loading...</div>
-    </div>
-  </div>
-  <!-- This script installs service_worker.js to provide PWA functionality to
-       application. For more information, see:
-       https://developers.google.com/web/fundamentals/primers/service-workers -->
-  <script src="flutter.js" defer></script>
-  <script src="main.dart.js" type="application/javascript"></script>
-</body>
+      <div class="hero-art">
+        <div class="hero-glow"></div>
+        <img src="assets/photos/colored.png" alt="Illustrated portrait of Mohamed Naser" />
+        <div class="stat-stack">
+          <div><strong>6+</strong><span>Years building apps</span></div>
+          <div><strong>500K+</strong><span>MNG store downloads</span></div>
+          <div><strong>5</strong><span>Platforms: iOS, Android, Windows, macOS, Web</span></div>
+        </div>
+      </div>
+    </section>
 
+    <section class="section" id="about">
+      <div class="section-head">
+        <p class="kicker">About</p>
+        <h2>Get to know me</h2>
+      </div>
+      <div class="about-grid">
+        <p>
+          Senior Mobile Application Developer with 6+ years of experience building
+          scalable, enterprise-grade Flutter applications. I work across Clean
+          Architecture, BLoC/Cubit, and cross-platform delivery for iOS, Android,
+          Windows, macOS, and Web.
+        </p>
+        <p>
+          My current focus is high-security government software: dual API-gateway
+          routing, TLS SPKI pinning, device integrity, biometrics, hardware scanners,
+          real-time messaging, and production monitoring. I also ship consumer and
+          commercial apps with payments, maps, wallets, and store releases.
+        </p>
+      </div>
+      <div class="chips">
+        <span>Flutter</span><span>Dart</span><span>BLoC / Cubit</span>
+        <span>TLS pinning</span><span>SignalR</span><span>Firebase</span>
+        <span>Windows / macOS</span><span>Flutter Web</span>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="section-head">
+        <p class="kicker">Experience</p>
+        <h2>Where the hard work ships</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <div class="when">Apr 2025 — Present</div>
+          <div>
+            <h3>Saudi Business Machines (SBM)</h3>
+            <p class="meta">Senior Mobile Application Developer · Riyadh</p>
+            <ul>
+              <li>Lead Flutter delivery for Ministry of National Guard products, including the public MNG app, Alshamel correspondence platform, and Smart Secretary.</li>
+              <li>Implemented enterprise security controls: secure storage, biometrics, TLS SPKI pinning, device-integrity checks, and environment flavors.</li>
+              <li>Shipped multi-module employee services, real-time notifications, dual API-gateway/legacy routing, and production monitoring with AppDynamics and Firebase.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when">Dec 2023 — Mar 2025</div>
+          <div>
+            <h3>Amanah Tecnologia</h3>
+            <p class="meta">Mobile Application Developer · Cairo</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">Jun 2022 — Jun 2023</div>
+          <div>
+            <h3>SpiderSEO</h3>
+            <p class="meta">Mobile Application Developer · Riyadh</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">Nov 2021 — May 2022</div>
+          <div>
+            <h3>MG-Group</h3>
+            <p class="meta">Mobile Application Developer · Cairo</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">May 2020 — onwards</div>
+          <div>
+            <h3>Freelance</h3>
+            <p class="meta">Mobile Application Developer · topweb, inzox, flexinnovo, hawsabah, rayan</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-head">
+        <p class="kicker">Featured</p>
+        <h2>Government systems with real constraints</h2>
+      </div>
+
+      <article class="feature">
+        <div class="feature-top">
+          <div>
+            <p class="tag">Public government app · 500K+ store downloads</p>
+            <h3>Ministry of National Guard (MNG)</h3>
+          </div>
+          <div class="links">
+            <a href="https://apps.apple.com/sa/app/id1459746008" target="_blank" rel="noopener">App Store</a>
+            <a href="https://play.google.com/store/apps/details?id=com.mong.mng" target="_blank" rel="noopener">Play Store</a>
+          </div>
+        </div>
+        <p>Public app for employees and visitors: digital wallet, Hassen notices, Wajeb offers, visit permits, HR/self-services, committees, and emergency flows.</p>
+        <ul class="detail-list">
+          <li>Harder modules: Esnad approvals, Assyst ITSM with dynamic forms, fire reporting with maps, rotating wallet QR cards, and QR/Zebra DataWedge scanners for facility access.</li>
+          <li>Dual-host networking with API-gateway routing and legacy MNS fallback, remote config for maintenance/force update/session timeout, and flavors for test, dev, prod, and prod-test.</li>
+          <li>Production hardening with secure storage, biometrics, TLS SPKI pinning, device-integrity checks, screenshot protection, Arabic PDF/signature workflows, FCM, Firebase Analytics, and AppDynamics.</li>
+        </ul>
+      </article>
+
+      <article class="feature">
+        <div class="feature-top">
+          <div>
+            <p class="tag">Enterprise correspondence · mobile, desktop, web</p>
+            <h3>Alshamel</h3>
+          </div>
+        </div>
+        <p>Enterprise correspondence platform for inbox, sent items, search, locked correspondence, notes, process routing, and request tracking.</p>
+        <ul class="detail-list">
+          <li>Confirm-and-sign, pass-to, return, and old-version restore workflows, with drawn/camera-captured signatures and stroke extraction from paper photos.</li>
+          <li>Biometric login, secure storage, watermarking, screenshot protection, token refresh, gzip/native HTTP, HTTP/3 detection, and AppDynamics monitoring.</li>
+          <li>Multi-platform delivery across mobile, tablet, Windows (MSIX), macOS, and web.</li>
+        </ul>
+      </article>
+
+      <article class="feature">
+        <div class="feature-top">
+          <div>
+            <p class="tag">Internal executive office · real-time operations</p>
+            <h3>Smart Secretary (IAS)</h3>
+          </div>
+        </div>
+        <p>Internal executive-office app with role-based homes for executives, secretaries, and kitchen staff.</p>
+        <ul class="detail-list">
+          <li>Visitors, appointments, meeting requests, urgent tasks, hospitality, incoming calls, video calls, file tables, and custom notification chat.</li>
+          <li>SignalR real-time updates for bells, read receipts, DND, attendance, and order status, plus proactive JWT refresh and SignalR reconnect.</li>
+          <li>FCM custom notification sounds with per-sound Android channels, TLS SPKI pinning on Dio and SignalR, and device-integrity enforcement.</li>
+        </ul>
+      </article>
+
+      <div class="section-head compact">
+        <p class="kicker">Selected apps</p>
+        <h2>More shipped products</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>U-Sell</h3>
+          <p>E-commerce marketplace for buying and selling, built with Clean Architecture.</p>
+          <div class="links">
+            <a href="https://apps.apple.com/eg/app/u-sell/id6747202191" target="_blank" rel="noopener">App Store</a>
+            <a href="https://play.google.com/store/apps/details?id=com.raiyansoft.usell" target="_blank" rel="noopener">Play Store</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <h3>Shottar</h3>
+          <p>Education platform with quizzes, course enrollment, payments, and live engagement.</p>
+          <div class="links">
+            <a href="https://apps.apple.com/eg/app/shottar/id6751204866" target="_blank" rel="noopener">App Store</a>
+            <a href="https://play.google.com/store/apps/details?id=com.raiyansoft.shottar" target="_blank" rel="noopener">Play Store</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <h3>HCI</h3>
+          <p>Event app for schedules, speakers, and session details with real-time updates and QR access.</p>
+          <div class="links">
+            <a href="https://apps.apple.com/eg/app/human-capability-initiative/id6743078047" target="_blank" rel="noopener">App Store</a>
+            <a href="https://play.google.com/store/apps/details?id=com.hci.prod" target="_blank" rel="noopener">Play Store</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <h3>Servio</h3>
+          <p>Maintenance app for service requests, payments, notifications, and flavored releases.</p>
+          <div class="links">
+            <a href="https://apps.apple.com/us/app/id1636639957" target="_blank" rel="noopener">App Store</a>
+            <a href="https://play.google.com/store/apps/details?id=com.alessa.fixme" target="_blank" rel="noopener">Play Store</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/projects/quickyclean.png" alt="" />
+          <h3>Quicky Clean</h3>
+          <p>Car-wash booking with packages, maps, payments, sockets, and notifications.</p>
+          <div class="links">
+            <a href="https://apps.apple.com/sa/app/quicky-clean/id6470739682" target="_blank" rel="noopener">App Store</a>
+            <a href="https://play.google.com/store/apps/details?id=com.quickyclean.quickycleanapp" target="_blank" rel="noopener">Play Store</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/projects/silah.png" alt="" />
+          <h3>Silah</h3>
+          <p>Social reminders app with local storage, notifications, and animated flows.</p>
+        </article>
+        <article class="project-card">
+          <img src="assets/projects/kinda.png" alt="" />
+          <h3>Kinda</h3>
+          <p>Doctor and patient app for reservations, chat, and online consultations.</p>
+        </article>
+        <article class="project-card">
+          <img src="assets/projects/umed.png" alt="" />
+          <h3>U-MED</h3>
+          <p>Healthcare insurance app with QR flows, payments, and provider discounts.</p>
+          <div class="links">
+            <a href="https://play.google.com/store/apps/details?id=inzox.umed.customer" target="_blank" rel="noopener">Play Store</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/projects/tastyvoo.png" alt="" />
+          <h3>TastyVoo</h3>
+          <p>Cloud-kitchen delivery with orders, wallet management, and statistics.</p>
+        </article>
+        <article class="project-card">
+          <img src="assets/projects/ghazal.png" alt="" />
+          <h3>Ghazal</h3>
+          <p>Studio app for orders, reservations, and a digital gallery.</p>
+        </article>
+        <article class="project-card">
+          <img src="assets/projects/tshleh.png" alt="" />
+          <h3>TshlehPlus</h3>
+          <p>Auto-parts store with product listing and in-app chat.</p>
+          <div class="links">
+            <a href="https://apps.apple.com/us/app/tshleh-plus/id1596799149" target="_blank" rel="noopener">App Store</a>
+            <a href="https://play.google.com/store/apps/details?id=com.alsehamy.tshlehplus" target="_blank" rel="noopener">Play Store</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/projects/spiderseo.png" alt="" />
+          <h3>SpiderSEO</h3>
+          <p>SEO services app for syncing data, buying services, and deployment updates.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-head">
+        <p class="kicker">Skills</p>
+        <h2>What I use in production</h2>
+      </div>
+      <div class="skill-grid">
+        <div>
+          <h3>Mobile &amp; platforms</h3>
+          <p>Flutter, Dart, iOS, Android, Windows, macOS, Flutter Web, Swift, Kotlin</p>
+        </div>
+        <div>
+          <h3>Architecture</h3>
+          <p>Clean Architecture, BLoC/Cubit, Retrofit, Dio, GetIt, AutoRoute, testing, CI/CD</p>
+        </div>
+        <div>
+          <h3>Security</h3>
+          <p>Secure storage, biometrics, TLS SPKI pinning, device integrity, screenshot protection, flavors</p>
+        </div>
+        <div>
+          <h3>Realtime &amp; ops</h3>
+          <p>FCM, SignalR, Firebase Analytics, AppDynamics, remote config, Shorebird, hardware scanners</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-head">
+        <p class="kicker">Contact</p>
+        <h2>Let’s build something solid</h2>
+      </div>
+      <div class="contact-grid">
+        <a href="mailto:mo7amedelshmnhory@gmail.com">
+          <span>Email</span>
+          <strong>mo7amedelshmnhory@gmail.com</strong>
+        </a>
+        <a href="tel:+966500282140">
+          <span>Phone</span>
+          <strong>+966 50 028 2140</strong>
+        </a>
+        <a href="https://wa.me/966500282140" target="_blank" rel="noopener">
+          <span>WhatsApp</span>
+          <strong>Message me</strong>
+        </a>
+        <div>
+          <span>Location</span>
+          <strong>Riyadh, Saudi Arabia</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Mohamed Naser</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
 </html>
